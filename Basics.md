@@ -125,7 +125,7 @@ Get the pid from the ```ps``` command
 ![image](https://user-images.githubusercontent.com/69865283/180643870-6822d468-beb7-4b70-9e05-6af99acdfa55.png)
 
 
-### !! - alias
+### !! - previous cmd alias
 
 Executes the previous command. ```!!``` acts as an alias to the previous command.
 
@@ -133,7 +133,7 @@ Executes the previous command. ```!!``` acts as an alias to the previous command
 ![image](https://user-images.githubusercontent.com/69865283/180649768-e5904587-55a0-4336-8efe-03e4079d08d6.png)
 
 
-### ?
+### ? - exit status
 
 Exit status of the previous command execution is stored in the special variable ```?```
 
