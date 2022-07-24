@@ -64,6 +64,11 @@ There should be no space before or after the ```=``` sign
 ![image](https://user-images.githubusercontent.com/69865283/180640739-0f2f5520-3fa1-4be0-9129-7db660969ad1.png)
 
 
+Valid and invalid variable names
+
+![image](https://user-images.githubusercontent.com/69865283/180640911-7cac7f72-401a-4adb-9ccc-e619c481695d.png)
+
+
 
 
 
