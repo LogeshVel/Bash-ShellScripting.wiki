@@ -75,5 +75,15 @@ Appending variables and/or using variables in the test
 ![image](https://user-images.githubusercontent.com/69865283/180641682-0aa54a93-2cb1-4f81-a6de-9e68b7f69b25.png)
 
 
+### UID, EUID, whoami, id 
+
+UID and EUID : User ID and Effective User ID (most of them are same almost all time)
+
+whoami -  print effective user
+
+id - print real and effective user and group IDs
+
+
+![image](https://user-images.githubusercontent.com/69865283/180642593-be397f91-97d3-4f12-884d-ee7a2e9c3f6a.png)
 
 
