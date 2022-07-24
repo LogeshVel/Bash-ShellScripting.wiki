@@ -1,3 +1,13 @@
+## [[
+
+[[ is a shell keyword
+
+
+
+![image](https://user-images.githubusercontent.com/69865283/180643725-1436661a-be71-4136-b622-c2cccfdccf38.png)
+
+
+
 ## if statement
 
 Syntax
