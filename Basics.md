@@ -133,3 +133,12 @@ Executes the previous command. ```!!``` acts as an alias to the previous command
 ![image](https://user-images.githubusercontent.com/69865283/180649768-e5904587-55a0-4336-8efe-03e4079d08d6.png)
 
 
+### ?
+
+Exit status of the previous command execution is stored in the special variable ```?```
+
+```echo $?```
+
+![image](https://user-images.githubusercontent.com/69865283/180649956-101eb12c-b0bb-45e8-ab3a-b0488383bc8d.png)
+
+
