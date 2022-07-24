@@ -40,10 +40,16 @@ Example
 ```type echo```
 ```type -a echo```
 
+![image](https://user-images.githubusercontent.com/69865283/180640563-bc2277d2-7eeb-4fcb-a5df-f84948e79444.png)
+
+
 #### uptime
 
 To check the uptime of the system
 ```uptime```
 
+![image](https://user-images.githubusercontent.com/69865283/180640590-197ab147-57cd-4f74-9e48-e2e10ff52a88.png)
+
+uptime is not a shell builtin.
 
 
