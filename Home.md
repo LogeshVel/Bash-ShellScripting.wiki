@@ -68,6 +68,9 @@ Valid and invalid variable names
 
 ![image](https://user-images.githubusercontent.com/69865283/180640911-7cac7f72-401a-4adb-9ccc-e619c481695d.png)
 
+**Single qoutes prevents the expansion of the variables.(The characters inside the single qoute is displayes as it is. no interpretation)**
+
+![image](https://user-images.githubusercontent.com/69865283/180641025-c73c677a-b24b-4bcd-9e99-b74e57cc879b.png)
 
 
 
