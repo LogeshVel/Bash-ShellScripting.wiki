@@ -28,3 +28,19 @@ Example.
 #### Comments
 
 Using ```#``` infront of the line is the comment in the script.
+
+
+#### type
+
+To check whether the command is the shell built in we can use ```type``` command.
+
+
+Example
+
+```type echo```
+```type -a echo```
+
+
+
+
+
