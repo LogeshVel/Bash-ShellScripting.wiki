@@ -26,5 +26,5 @@ else
 fi
 ```
 
-The above if expression can also be written as ```"$a" -eq 1```
+The above if expression can also be written as ```"$a" -eq 1``` or ```$a -eq 1```
 
