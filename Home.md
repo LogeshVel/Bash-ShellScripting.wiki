@@ -40,7 +40,10 @@ Example
 ```type echo```
 ```type -a echo```
 
+#### uptime
 
+To check the uptime of the system
+```uptime```
 
 
 
