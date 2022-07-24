@@ -73,6 +73,10 @@ Valid and invalid variable names
 ![image](https://user-images.githubusercontent.com/69865283/180641025-c73c677a-b24b-4bcd-9e99-b74e57cc879b.png)
 
 
+Appending variables and/or using variables in the test
+
+![image](https://user-images.githubusercontent.com/69865283/180641682-0aa54a93-2cb1-4f81-a6de-9e68b7f69b25.png)
+
 
 
 
