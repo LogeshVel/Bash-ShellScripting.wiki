@@ -96,4 +96,14 @@ To store the command(output of the command) in a variable we can use either $(cm
 ![image](https://user-images.githubusercontent.com/69865283/180642889-ef77f5db-e1a3-49bf-aa36-4a01566e4f32.png)
 
 
+### ; (semicolon)
+
+Semicolon is used to send the multiple commands at a time.
+
+```cmd; cmd; ...```
+
+The Space before and after the ```;``` doesn't matter.
+
+![image](https://user-images.githubusercontent.com/69865283/180643580-f71cb6f3-a4ea-415c-80c6-d3f75f4076e0.png)
+
 
