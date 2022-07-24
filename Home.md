@@ -1,18 +1,22 @@
 # Shell Scripting
 
-### Contents
-
-* Introduction
-
 
 #### Shebang
 ```#!``` The first line of the script is used to mention the interpreter of this script.
 
 The Shebang is an optional one. 
 
-Either we can provide the shebang and make the file executable by ```chmod +x <filename>``` and then just execute that file
+Either we can provide the shebang and make the file executable by ```chmod +x <filename>``` or ```chmod 755 <filename>``` and then just execute that file
 
 Or just ignore the shebang and then execute the file by ```bash <filename>```
+
+
+chmod permission numbers
+```
+r - 4
+w - 2
+x - 1
+```
 
 Example. 
         
