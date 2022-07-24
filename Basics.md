@@ -107,3 +107,22 @@ The Space before and after the ```;``` doesn't matter.
 ![image](https://user-images.githubusercontent.com/69865283/180643580-f71cb6f3-a4ea-415c-80c6-d3f75f4076e0.png)
 
 
+### ps, kill
+
+ ps - report a snapshot of the current processes.
+
+kill - send a signal to a process
+
+![image](https://user-images.githubusercontent.com/69865283/180643933-a222442a-0f65-4397-847d-f5a6fc3f2b6b.png)
+
+To Kill the running process
+
+```kill -9 <pid>``` 
+
+Get the pid from the ```ps``` command
+
+
+![image](https://user-images.githubusercontent.com/69865283/180643870-6822d468-beb7-4b70-9e05-6af99acdfa55.png)
+
+
+
