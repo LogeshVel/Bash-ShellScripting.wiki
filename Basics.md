@@ -125,7 +125,7 @@ Get the pid from the ```ps``` command
 ![image](https://user-images.githubusercontent.com/69865283/180643870-6822d468-beb7-4b70-9e05-6af99acdfa55.png)
 
 
-### !!
+### !! - alias
 
 Executes the previous command. ```!!``` acts as an alias to the previous command.
 
