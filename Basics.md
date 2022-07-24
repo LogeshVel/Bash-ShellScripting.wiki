@@ -87,3 +87,13 @@ id - print real and effective user and group IDs
 ![image](https://user-images.githubusercontent.com/69865283/180642593-be397f91-97d3-4f12-884d-ee7a2e9c3f6a.png)
 
 
+### $() and ``
+
+To store the command(output of the command) in a variable we can use either $(cmd) or `cmd`
+
+![image](https://user-images.githubusercontent.com/69865283/180642858-a60faacf-aba7-4e2a-9aa0-54ba0857fb05.png)
+
+![image](https://user-images.githubusercontent.com/69865283/180642889-ef77f5db-e1a3-49bf-aa36-4a01566e4f32.png)
+
+
+
