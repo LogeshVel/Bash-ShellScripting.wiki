@@ -1,0 +1,79 @@
+### Shebang
+```#!``` The first line of the script is used to mention the interpreter of this script.
+
+The Shebang is an optional one. 
+
+Either we can provide the shebang and make the file executable by ```chmod +x <filename>``` or ```chmod 755 <filename>``` and then just execute that file
+
+Or just ignore the shebang and then execute the file by ```bash <filename>```
+
+
+chmod permission numbers
+```
+r - 4
+w - 2
+x - 1
+```
+
+Example. 
+        
+```#!/bin/bash``` in the first line tells that this script will be interpreted by the bash shell.
+
+```#!/usr/bin/python``` in hte first line tells that this scrpit will be interpreted by the Python.
+
+
+### Comments
+
+Using ```#``` infront of the line is the comment in the script.
+
+
+### type
+
+To check whether the command is the shell built in we can use ```type``` command.
+
+
+Example
+
+```type echo```
+```type -a echo```
+
+![image](https://user-images.githubusercontent.com/69865283/180640563-bc2277d2-7eeb-4fcb-a5df-f84948e79444.png)
+
+
+### uptime
+
+To check the uptime of the system
+```uptime```
+
+![image](https://user-images.githubusercontent.com/69865283/180640590-197ab147-57cd-4f74-9e48-e2e10ff52a88.png)
+
+uptime is not a shell builtin.
+
+![image](https://user-images.githubusercontent.com/69865283/180640663-2b856703-de86-4da3-b7c5-a15cbca9045f.png)
+
+### variable
+
+```VARIABLENAME='value'```
+There should be no space before or after the ```=``` sign
+
+![image](https://user-images.githubusercontent.com/69865283/180640730-ccf33ecb-c81c-4661-bba7-026f2d186559.png)
+
+![image](https://user-images.githubusercontent.com/69865283/180640739-0f2f5520-3fa1-4be0-9129-7db660969ad1.png)
+
+
+Valid and invalid variable names
+
+![image](https://user-images.githubusercontent.com/69865283/180640911-7cac7f72-401a-4adb-9ccc-e619c481695d.png)
+
+**Single qoutes prevents the expansion of the variables.(The characters inside the single qoute is displayes as it is. no interpretation)**
+
+![image](https://user-images.githubusercontent.com/69865283/180641025-c73c677a-b24b-4bcd-9e99-b74e57cc879b.png)
+
+
+Appending variables and/or using variables in the test
+
+![image](https://user-images.githubusercontent.com/69865283/180641682-0aa54a93-2cb1-4f81-a6de-9e68b7f69b25.png)
+
+
+
+
