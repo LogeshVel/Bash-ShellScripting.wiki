@@ -52,4 +52,19 @@ To check the uptime of the system
 
 uptime is not a shell builtin.
 
+![image](https://user-images.githubusercontent.com/69865283/180640663-2b856703-de86-4da3-b7c5-a15cbca9045f.png)
+
+#### Assign value to a variable
+
+```VARIABLENAME='value'```
+There should be no space before or after the ```=``` sign
+
+![image](https://user-images.githubusercontent.com/69865283/180640730-ccf33ecb-c81c-4661-bba7-026f2d186559.png)
+
+![image](https://user-images.githubusercontent.com/69865283/180640739-0f2f5520-3fa1-4be0-9129-7db660969ad1.png)
+
+
+
+
+
 
