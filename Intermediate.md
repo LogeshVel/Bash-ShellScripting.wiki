@@ -92,13 +92,6 @@ Using stdin
 ![image](https://user-images.githubusercontent.com/69865283/180819632-a85384f3-a4e9-4042-9f49-a548b35b4a66.png)
 
 
-## [[
-
-[[ is a shell keyword
-
-![image](https://user-images.githubusercontent.com/69865283/180818349-ddb1cfde-eb09-43df-a752-9197001d3620.png)
-
-
 ## if statement
 
 Syntax
@@ -129,3 +122,25 @@ fi
 
 The above if expression can also be written as ```"$a" -eq 1``` or ```$a -eq 1```
 
+### elif
+
+We can also use the ```elif [[ expression ]]``` for the multiple condition check
+
+Example:
+
+```
+read -p "Enter any number : " NUM
+
+if [[ $NUM = 0 ]]
+then
+    echo "I didn't expect 0 as the input"
+    exit 0
+elif [[ $NUM -lt 11 ]]
+then
+    echo "Between 1 and 10"
+    exit 0
+else
+    echo "Greater than 10"
+    exit 0
+fi
+```
