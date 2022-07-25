@@ -59,7 +59,11 @@ To print n bytes
 
 ![image](https://user-images.githubusercontent.com/69865283/180818711-55a194c3-d50e-4d3e-9baf-9fb35d68f9c5.png)
 
+Using stdin
 
+```echo "strings" | head -c 2```
+
+![image](https://user-images.githubusercontent.com/69865283/180819632-a85384f3-a4e9-4042-9f49-a548b35b4a66.png)
 
 ## if statement
 
