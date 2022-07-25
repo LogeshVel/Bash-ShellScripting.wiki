@@ -4,6 +4,27 @@ We can use ```type``` command to check whether the command or is what type shell
 
 example:
 
-```
-type ps
-```
+
+```type ps```
+
+
+## man bash
+
+To see all available **shell variables** and much more.
+
+```man bash```
+
+Here are some of the shell variables
+
+
+![image](https://user-images.githubusercontent.com/69865283/180686010-13b7660f-d567-4cfd-9c48-a9dcfe1f4864.png)
+
+## printenv 
+
+```printenv``` - print all or part of environment
+
+![image](https://user-images.githubusercontent.com/69865283/180687586-aebe8faf-d6ef-4a21-8579-2424ca9adc30.png)
+
+
+
+
