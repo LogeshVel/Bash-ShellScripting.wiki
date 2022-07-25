@@ -1,8 +1,23 @@
-## [[
+## fold
 
-[[ is a shell keyword
+```fold``` - wrap each input line to fit in specified width
 
-![image](https://user-images.githubusercontent.com/69865283/180818349-ddb1cfde-eb09-43df-a752-9197001d3620.png)
+       -b, --bytes
+              count bytes rather than columns
+
+       -s, --spaces
+              break at spaces
+
+       -w, --width=WIDTH
+              use WIDTH columns instead of 80
+
+![image](https://user-images.githubusercontent.com/69865283/180822377-56414a11-5724-40a8-9447-9ec2b3a09faa.png)
+
+
+Using stdin
+
+![image](https://user-images.githubusercontent.com/69865283/180822715-7950520c-d81f-4ac1-87fd-59b44ec7cc66.png)
+
 
 
 ## read
@@ -64,6 +79,14 @@ Using stdin
 ```echo "strings" | head -c 2```
 
 ![image](https://user-images.githubusercontent.com/69865283/180819632-a85384f3-a4e9-4042-9f49-a548b35b4a66.png)
+
+
+## [[
+
+[[ is a shell keyword
+
+![image](https://user-images.githubusercontent.com/69865283/180818349-ddb1cfde-eb09-43df-a752-9197001d3620.png)
+
 
 ## if statement
 
