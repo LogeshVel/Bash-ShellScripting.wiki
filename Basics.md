@@ -142,3 +142,9 @@ Exit status of the previous command execution is stored in the special variable 
 ![image](https://user-images.githubusercontent.com/69865283/180649956-101eb12c-b0bb-45e8-ab3a-b0488383bc8d.png)
 
 
+### [[ - conditional expression EXPRESSION.
+
+```[[``` is a shell keyword
+
+![image](https://user-images.githubusercontent.com/69865283/180818349-ddb1cfde-eb09-43df-a752-9197001d3620.png)
+
