@@ -2,9 +2,8 @@
 
 [[ is a shell keyword
 
+![image](https://user-images.githubusercontent.com/69865283/180818349-ddb1cfde-eb09-43df-a752-9197001d3620.png)
 
-
-![image](https://user-images.githubusercontent.com/69865283/180643725-1436661a-be71-4136-b622-c2cccfdccf38.png)
 
 ## read
 
@@ -29,6 +28,29 @@ If no NAMEs are supplied, the line read is stored in the REPLY variable.
 ![image](https://user-images.githubusercontent.com/69865283/180652601-2a2f128b-f8c0-4251-87c1-d2152a8f4484.png)
 
 ![image](https://user-images.githubusercontent.com/69865283/180652748-96e4e3fd-45b0-41c5-8058-5319ffd619af.png)
+
+
+## head
+
+```head``` - output the first part of files
+
+Print the first 10 lines of each FILE to standard output.
+
+With no FILE, or when FILE is -, read standard input.
+
+_reading n line_
+
+![image](https://user-images.githubusercontent.com/69865283/180817629-03bde96f-a83c-48a0-b2b7-88672b825fc5.png)
+
+_with verbose_
+
+![image](https://user-images.githubusercontent.com/69865283/180817808-96ba9da0-a593-4770-a68f-34f78e5ab21e.png)
+
+_read all line but not last n lines_
+
+neglected last 10 lines ```n -10``` 
+
+![image](https://user-images.githubusercontent.com/69865283/180818005-d27f2a62-0605-43b6-9f7e-a07d1770aa77.png)
 
 
 ## if statement
