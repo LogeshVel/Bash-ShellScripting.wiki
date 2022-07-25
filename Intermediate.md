@@ -53,6 +53,14 @@ neglected last 10 lines ```n -10```
 ![image](https://user-images.githubusercontent.com/69865283/180818005-d27f2a62-0605-43b6-9f7e-a07d1770aa77.png)
 
 
+To print n bytes
+
+```-c n```
+
+![image](https://user-images.githubusercontent.com/69865283/180818711-55a194c3-d50e-4d3e-9baf-9fb35d68f9c5.png)
+
+
+
 ## if statement
 
 Syntax
