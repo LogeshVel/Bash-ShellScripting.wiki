@@ -18,6 +18,17 @@ Using stdin
 
 ![image](https://user-images.githubusercontent.com/69865283/180822715-7950520c-d81f-4ac1-87fd-59b44ec7cc66.png)
 
+## shuf
+
+```shuf``` - generate random permutations
+
+Write a random permutation of the input lines to standard output.
+
+With no FILE, or when FILE is -, read standard input.
+
+```shuf``` shuffles only the lines not the characters. So we have to make them as line using fold and make ```shuf``` to shuffle
+
+![image](https://user-images.githubusercontent.com/69865283/180823794-63739abf-276f-4836-9d4a-d134e7459148.png)
 
 
 ## read
