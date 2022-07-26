@@ -167,6 +167,16 @@ EXAMPLES
 
 ## cli args
 
+```
+#!/bin/bash
+
+echo "* : $*"
+echo "# : $#"
+echo "@ : $@"
+
+echo "exit"
+```
+
 ![image](https://user-images.githubusercontent.com/69865283/180915008-420511df-c8af-434c-803d-e4848a4d64a4.png)
 
 
