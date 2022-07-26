@@ -165,6 +165,17 @@ EXAMPLES
 ![image](https://user-images.githubusercontent.com/69865283/180913038-499d1598-f9ec-4f7a-8814-2d9c2556a7fc.png)
 
 
+## cli args
+
+![image](https://user-images.githubusercontent.com/69865283/180915008-420511df-c8af-434c-803d-e4848a4d64a4.png)
+
+
+### Special parameters
+
+![image](https://user-images.githubusercontent.com/69865283/180914428-5f99b872-964c-401e-b705-101cb8d3db65.png)
+
+
+
 
 ## if statement
 
