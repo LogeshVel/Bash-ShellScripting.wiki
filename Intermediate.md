@@ -314,4 +314,36 @@ done
 ![image](https://user-images.githubusercontent.com/69865283/180917724-fa7b54ef-0499-466a-a9e5-845e24652d31.png)
 
 
+## while
+
+```while``` : while COMMANDS; do COMMANDS; done
+
+**Syntax**
+```
+while [[ expression ]]
+do
+  cmds
+done
+```
+
+Once the expression returns False then the while loop will be breaked.
+
+## shift
+
+```shift``` : shift [n]
+
+Shift positional parameters.
+
+_Say you have passed 5 arguments to the script then shift removes the $1 value and assigns $2 value to $1 and so on..._
+
+![image](https://user-images.githubusercontent.com/69865283/181061653-e80016c9-f8dc-48e2-be0e-1af2a60540db.png)
+
+```shift n``` - shifts n positional parameters
+
+By default ```shift``` has n as 1
+
+![image](https://user-images.githubusercontent.com/69865283/181062305-802ab96e-f44c-4399-9d58-c805cd8451ef.png)
+
+
+
 
