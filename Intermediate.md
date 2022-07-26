@@ -182,6 +182,11 @@ echo "exit"
 
 ### Special parameters
 
+```$*``` is equivalent to ```$1c$2c...```, where c is the first character of the value of the IFS variable.  If IFS is unset, the parameters are separated by spaces.
+
+```$@``` is equivalent to ```"$1" "$2" ...```
+
+
 ![image](https://user-images.githubusercontent.com/69865283/180914428-5f99b872-964c-401e-b705-101cb8d3db65.png)
 
 
