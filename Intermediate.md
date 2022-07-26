@@ -178,6 +178,19 @@ EXAMPLES
 
 ## cli args
 
+Positional parameters, passed from command line to script, passed to a function
+
+$0, $1, $2, etc.
+
+- $0 tells the script name
+- $1 first arg
+- so on...
+
+
+- $# Number of command-line arguments or positional parameters
+- $* All of the positional parameters
+- $@ same as $*
+
 ```
 #!/bin/bash
 
