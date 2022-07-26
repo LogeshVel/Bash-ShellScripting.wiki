@@ -1,3 +1,14 @@
+## which
+
+```which``` - locate a command
+
+which [-a] filename ...
+
+-a     print all matching pathnames of each argument
+
+![image](https://user-images.githubusercontent.com/69865283/181052959-f8b07a54-f5ce-45a6-b16f-d080e166293e.png)
+
+
 ## fold
 
 ```fold``` - wrap each input line to fit in specified width
