@@ -186,6 +186,23 @@ echo "exit"
 
 ```$@``` is equivalent to ```"$1" "$2" ...```
 
+The only difference between $@ and $* is observed only when they have been used inside the double quotes.
+```
+ $@   ==  $*
+"$@" != "$*"
+```
+same cmd comparison
+
+```
+$@   == "$@"
+$*   != "$*"
+```
+
+"$*" considers all the positional arguments passed as an single word separated by space (first IFS - mentioned in the below image)
+
+
+![image](https://user-images.githubusercontent.com/69865283/181045490-f3978cd0-65fb-46a3-a79e-31d21499d16d.png)
+
 
 ![image](https://user-images.githubusercontent.com/69865283/180914428-5f99b872-964c-401e-b705-101cb8d3db65.png)
 
