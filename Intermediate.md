@@ -91,6 +91,31 @@ Using stdin
 
 ![image](https://user-images.githubusercontent.com/69865283/180819632-a85384f3-a4e9-4042-9f49-a548b35b4a66.png)
 
+## hash
+
+```hash``` - hash database access method
+
+Remember or display program locations.
+    
+Determine and remember the full pathname of each command NAME.
+
+Here in the below image we could see that the ```nano``` comamnd path is hashed. Which means even if we delete the program from that path the bash will still try to access that path since it is hashed(cache). We also need to clear the hash.
+
+![image](https://user-images.githubusercontent.com/69865283/180911285-0a45efa3-1802-4334-b44b-676d586105ea.png)
+
+To list the hashs
+
+```hash -l```
+
+![image](https://user-images.githubusercontent.com/69865283/180911354-38d88880-48ac-4b22-babe-b08a92fc2ab3.png)
+
+To delete the hash table
+
+```hash -r```
+
+![image](https://user-images.githubusercontent.com/69865283/180911476-b3c6d0fa-e0a4-4437-8170-cbc510d94324.png)
+
+
 
 ## if statement
 
