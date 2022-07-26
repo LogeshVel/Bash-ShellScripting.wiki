@@ -115,6 +115,55 @@ To delete the hash table
 
 ![image](https://user-images.githubusercontent.com/69865283/180911476-b3c6d0fa-e0a4-4437-8170-cbc510d94324.png)
 
+## basename
+
+```basename``` - strip directory and suffix from filenames
+
+Print NAME with any leading directory components removed.  If specified, also remove a trailing SUFFIX.
+
+       -a, --multiple
+              support multiple arguments and treat each as a NAME
+
+       -s, --suffix=SUFFIX
+              remove a trailing SUFFIX; implies -a
+
+
+EXAMPLES
+       basename /usr/bin/sort
+              -> "sort"
+
+       basename include/stdio.h .h
+              -> "stdio"
+
+       basename -s .h include/stdio.h
+              -> "stdio"
+
+       basename -a any/str1 any/str2
+              -> "str1" followed by "str2"
+
+
+![image](https://user-images.githubusercontent.com/69865283/180912724-016c4340-f29f-4c09-b1fe-d4610c4ce364.png)
+
+
+## dirname
+
+```dirname``` - strip last component from file name
+
+Output each NAME with its last non-slash component and trailing slashes removed; if NAME contains no /'s, output '.' (meaning the current directory).
+
+
+EXAMPLES
+       dirname /usr/bin/
+              -> "/usr"
+
+       dirname dir1/str dir2/str
+              -> "dir1" followed by "dir2"
+
+       dirname stdio.h
+              -> "."
+
+![image](https://user-images.githubusercontent.com/69865283/180913038-499d1598-f9ec-4f7a-8814-2d9c2556a7fc.png)
+
 
 
 ## if statement
