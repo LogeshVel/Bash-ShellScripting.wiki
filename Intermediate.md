@@ -244,3 +244,12 @@ else
     exit 0
 fi
 ```
+
+## for
+
+```for``` : for NAME [in WORDS ... ] ; do COMMANDS; done
+
+![image](https://user-images.githubusercontent.com/69865283/180917724-fa7b54ef-0499-466a-a9e5-845e24652d31.png)
+
+
+
