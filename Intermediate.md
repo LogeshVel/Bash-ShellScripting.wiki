@@ -481,6 +481,13 @@ To append use ```&>>```
 
 ![image](https://user-images.githubusercontent.com/69865283/181304577-3411da30-b018-4618-a9da-933c012417f7.png)
 
+To redirect the err as out.
+
+``` 2>&1``` - making err to consider as out
+
+```cat -n``` numbers all the lines. We can clearly see that without the error redirection the cat command only takes the out. After the redirection (err as out) cat numbers the error line as well
+
+![image](https://user-images.githubusercontent.com/69865283/181305719-26e20d97-cd70-43e9-959b-2f3fa65cc3f1.png)
 
 
 
