@@ -401,4 +401,35 @@ Here in the below image I have given the password of the user _logesh_
 
 ![image](https://user-images.githubusercontent.com/69865283/181155387-6c012aff-a4ef-4640-bbbf-366dcc90c29f.png)
 
+## redirection
+
+### output
+
+we can redirect the standard output to some files using the ```>``` or ```>>```
+
+syntax:
+
+```cmd > filename```
+
+**>>** is used to append the output to the contents that already exists in that file.
+
+```cmd >> filename```
+
+![image](https://user-images.githubusercontent.com/69865283/181282426-a239d68b-7714-45ce-a975-bde45dbe43e7.png)
+
+Overide example:
+
+![image](https://user-images.githubusercontent.com/69865283/181282598-cf4825b9-967b-4d31-85d1-594dd989d2d5.png)
+
+
+Append example:
+
+![image](https://user-images.githubusercontent.com/69865283/181283005-979dc62f-19c5-48e6-a2be-5804210ad25d.png)
+
+
+
+
+
+
+
 
