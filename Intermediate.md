@@ -440,6 +440,28 @@ Example using read command.
 
 Here the first line of the file is read and it is stored in the REPLY variable(the default variable where the read command will store If we haven't specified our own variable)
 
+**FD**
+
+File Descriptor 0 - STDIN
+
+File Descriptor 1 - STDOUT
+
+File Descriptor 2 - STDERR
+
+By default the redirection takes 0 for input redirection and 1 for output redirection.
+
+We could also explicitly mention them.
+
+```FD<``` 
+
+```FD>```
+
+![image](https://user-images.githubusercontent.com/69865283/181290081-e690cee8-4a1c-4983-b78f-8511a55bc2bd.png)
+
+![image](https://user-images.githubusercontent.com/69865283/181290284-c7a22406-5482-41a1-b5fd-33bdd3e2ba09.png)
+
+
+
 
 ## | pipe
 
