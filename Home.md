@@ -39,12 +39,6 @@ __See the available formats in the man page__
 
 ![image](https://user-images.githubusercontent.com/69865283/180692271-897a9af9-8ad4-42d0-aaab-a59dc31d7ded.png)
 
-## FD
 
-File Descriptor 0 - STDIN
-
-File Descriptor 1 - STDOUT
-
-File Descriptor 2 - STDERR
 
 
