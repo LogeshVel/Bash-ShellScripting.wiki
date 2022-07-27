@@ -496,6 +496,9 @@ We can alse use ```|&```
 ![image](https://user-images.githubusercontent.com/69865283/181306232-86e0195c-3c7a-48c9-9603-6f5b0870af47.png)
 
 
+![image](https://user-images.githubusercontent.com/69865283/181307666-6577e8bf-4cfc-4e19-a264-4dc7f206c941.png)
+
+
 ## | pipe
 
 We can use pipe to send one cmds output to the next cmd. Its not exactly same as redirection but **output of one command can be transfered to another command**
