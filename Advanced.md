@@ -12,3 +12,8 @@ _Available hashing algorithmns_
 
 ![image](https://user-images.githubusercontent.com/69865283/180693981-4ba4f068-31b3-4d60-a0bf-08d172ff6ccd.png)
 
+## Pipelines
+
+
+## Lists
+
