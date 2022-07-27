@@ -475,7 +475,9 @@ I have explicitly mentioned the FD as 2 (STDERR)
 ![image](https://user-images.githubusercontent.com/69865283/181303586-6a4c2aad-5858-4ca1-adaa-d1c965f8daac.png)
 
 
-**TO redirect both the STDOUT and STDERR to the same file use ```&>```**
+**To redirect both the STDOUT and STDERR to the same file use ```&>```**
+
+To append use ```&>>```
 
 ![image](https://user-images.githubusercontent.com/69865283/181304577-3411da30-b018-4618-a9da-933c012417f7.png)
 
