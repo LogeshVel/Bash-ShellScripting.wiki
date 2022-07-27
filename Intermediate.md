@@ -460,6 +460,15 @@ We could also explicitly mention them.
 
 ![image](https://user-images.githubusercontent.com/69865283/181290284-c7a22406-5482-41a1-b5fd-33bdd3e2ba09.png)
 
+**To redirect the error (FD 2) to the file we need to explicitly mention that since by default FD 1 is used for output redirection**
+
+Head takes multiple inputs files but when the file doesn't exists then it will throws an error.
+
+Default redirection redirects only the out 
+
+I have explicitly mentioned the FD as 2 (STDERR)
+
+![image](https://user-images.githubusercontent.com/69865283/181302760-7fc8462c-e7bb-4ed6-9165-d369cbd97a02.png)
 
 
 
