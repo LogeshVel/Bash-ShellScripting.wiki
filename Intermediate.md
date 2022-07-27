@@ -393,5 +393,12 @@ I have forgot my root password so I just resetted with the ```passwd <user>``` c
 
 ![image](https://user-images.githubusercontent.com/69865283/181152607-fa6f11f8-2444-4407-9e65-dc9f16c57c6a.png)
 
+## sudo
+
+```sudo``` allows a permitted user to execute a command as the superuser or another user, as specified by the security policy.  The invoking user's real (not effective) user-ID is used to determine the user name with which to query the security policy.
+
+Here in the below image I have given the password of the user _logesh_
+
+![image](https://user-images.githubusercontent.com/69865283/181155387-6c012aff-a4ef-4640-bbbf-366dcc90c29f.png)
 
 
