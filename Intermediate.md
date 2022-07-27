@@ -483,7 +483,9 @@ To append use ```&>>```
 
 To redirect the err as out.
 
-``` 2>&1``` - making err to consider as out
+``` 2>&1``` - making err to consider as out. Here FD 2 is converted to FD 1
+
+``` 1>&2 ``` converts FD 1(out) to FD 2(err)
 
 ```cat -n``` numbers all the lines. We can clearly see that without the error redirection the cat command only takes the out. After the redirection (err as out) cat numbers the error line as well
 
