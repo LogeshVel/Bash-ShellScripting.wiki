@@ -470,6 +470,9 @@ I have explicitly mentioned the FD as 2 (STDERR)
 
 ![image](https://user-images.githubusercontent.com/69865283/181302760-7fc8462c-e7bb-4ed6-9165-d369cbd97a02.png)
 
+**we could also redirect output to one file and the err to another file**
+
+![image](https://user-images.githubusercontent.com/69865283/181303586-6a4c2aad-5858-4ca1-adaa-d1c965f8daac.png)
 
 
 ## | pipe
