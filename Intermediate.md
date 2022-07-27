@@ -427,7 +427,16 @@ Append example:
 ![image](https://user-images.githubusercontent.com/69865283/181283005-979dc62f-19c5-48e6-a2be-5804210ad25d.png)
 
 
+### input
 
+We can do input redirection to the commands that requires the stdin using ```<```.
+
+Example using read command.
+
+![image](https://user-images.githubusercontent.com/69865283/181285354-7be2f2bb-eab9-43df-a7dd-c4de21adde74.png)
+
+
+Here the first line of the file is read and it is stored in the REPLY variable(the default variable where the read command will store If we haven't specified our own variable)
 
 
 
