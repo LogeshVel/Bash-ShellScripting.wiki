@@ -489,6 +489,9 @@ To redirect the err as out.
 
 ![image](https://user-images.githubusercontent.com/69865283/181305719-26e20d97-cd70-43e9-959b-2f3fa65cc3f1.png)
 
+We can alse use ```|&```
+
+![image](https://user-images.githubusercontent.com/69865283/181306232-86e0195c-3c7a-48c9-9603-6f5b0870af47.png)
 
 
 ## | pipe
