@@ -345,5 +345,47 @@ By default ```shift``` has n as 1
 ![image](https://user-images.githubusercontent.com/69865283/181062305-802ab96e-f44c-4399-9d58-c805cd8451ef.png)
 
 
+## su
+
+```su``` - run a command with substitute user and group ID
+
+su allows to run commands with a substitute user and group ID.
+
+When called without arguments, su defaults to running an interactive shell as root.
+
+
+```su - <username>``` or ```su -l <username>```
+
+Start the shell as a login shell with an environment similar to a real login
+
+![image](https://user-images.githubusercontent.com/69865283/181151491-771583d2-9153-480e-88f2-e89d4d0c278c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/181151544-2c1b0e74-ba88-4cf5-a8ee-186bf598ba8d.png)
+
+
+Pass command to the shell with the -c option.
+
+```su -c <cmd> <username>```
+
+![image](https://user-images.githubusercontent.com/69865283/181151851-9afa14a8-ae8a-48ee-98df-741d6888111c.png)
+
+If the user is not passed then its by default uses the root user.
+
+```su -c <cmd>``` 
+
+```su -```
+
+
+![image](https://user-images.githubusercontent.com/69865283/181152205-fca44897-01ee-483a-90c5-e69fffe4d30a.png)
+
+
+### root user passwd reset
+
+I have forgot my root password so I just resetted with the ```passwd <user>``` command. This command requires **sudo** access(which is the password of  the current user not the root user password).
+
+[The primary difference between the two is the password they require: while 'sudo' requires current user's password, 'su' requires you to enter the root user password.](https://www.howtoforge.com/tutorial/sudo-vs-su/#:~:text='su'%20commands.-,Password,enter%20the%20root%20user%20password.)
+
+![image](https://user-images.githubusercontent.com/69865283/181152607-fa6f11f8-2444-4407-9e65-dc9f16c57c6a.png)
+
 
 
