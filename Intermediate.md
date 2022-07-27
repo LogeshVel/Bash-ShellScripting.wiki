@@ -439,6 +439,11 @@ Example using read command.
 Here the first line of the file is read and it is stored in the REPLY variable(the default variable where the read command will store If we haven't specified our own variable)
 
 
+## | pipe
+
+We can use pipe to send one cmds output to the next cmd. Its not exactly same as redirection but **output of one command can be transfered to another command**
+
+![image](https://user-images.githubusercontent.com/69865283/181286929-4f0cdd0e-ad42-418a-9575-bc302d0f3f68.png)
 
 
 
