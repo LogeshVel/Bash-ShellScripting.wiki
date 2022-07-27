@@ -403,6 +403,8 @@ Here in the below image I have given the password of the user _logesh_
 
 ## redirection
 
+Redirects stdout to the file and stdin from the file
+
 ### output
 
 we can redirect the standard output to some files using the ```>``` or ```>>```
