@@ -378,6 +378,12 @@ If the user is not passed then its by default uses the root user.
 
 ![image](https://user-images.githubusercontent.com/69865283/181152205-fca44897-01ee-483a-90c5-e69fffe4d30a.png)
 
+-s - Run the specified shell instead of the default.
+
+```su -s <shell>```
+
+![image](https://user-images.githubusercontent.com/69865283/181153035-02bffb76-06c0-4097-a4c3-893a0908c16b.png)
+
 
 ### root user passwd reset
 
