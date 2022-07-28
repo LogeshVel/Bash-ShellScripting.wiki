@@ -345,6 +345,29 @@ By default ```shift``` has n as 1
 ![image](https://user-images.githubusercontent.com/69865283/181062305-802ab96e-f44c-4399-9d58-c805cd8451ef.png)
 
 
+## case
+
+Execute commands based on pattern matching.
+
+case WORD in [PATTERN [| PATTERN]...) COMMANDS ;;]... esac
+
+```
+case <WORD> in
+  PATTERN1)
+    cmds
+    ;;
+  PATTERN2)
+    cmds
+    ;;
+esac
+```
+
+![image](https://user-images.githubusercontent.com/69865283/181539478-a1696d22-d671-460c-80c2-38b843797a16.png)
+
+
+
+
+
 ## su
 
 ```su``` - run a command with substitute user and group ID
