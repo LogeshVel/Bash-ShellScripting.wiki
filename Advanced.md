@@ -14,6 +14,13 @@ _Available hashing algorithmns_
 
 ## Pipelines
 
+See this topic in the ```man bash``` cmd
 
 ## Lists
+
+See this topic in the ```man bash``` cmd
+
+## Pattern Matching
+
+See this topic in the ```man bash``` cmd
 
