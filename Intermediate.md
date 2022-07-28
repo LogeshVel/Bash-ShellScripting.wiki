@@ -499,6 +499,13 @@ We can alse use ```|&```
 ![image](https://user-images.githubusercontent.com/69865283/181307666-6577e8bf-4cfc-4e19-a264-4dc7f206c941.png)
 
 
+If we don't want to redirect the output/error to any file or to screen, also at the same time we don't need to display the output to the screen then we could redorect them to ```/dev/null```
+
+example:
+
+```echo "unwanted" > /dev/null```
+
+
 ## | pipe
 
 We can use pipe to send one cmds output to the next cmd. Its not exactly same as redirection but **output of one command can be transfered to another command**
