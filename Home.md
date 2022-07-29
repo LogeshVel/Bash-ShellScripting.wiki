@@ -13,6 +13,14 @@ To check which shell type currently using, we could use the ```SHELL``` variable
 
 ![image](https://user-images.githubusercontent.com/69865283/181788794-60723ef9-fcf4-47f4-927d-a8ed887e1ff3.png)
 
+## command
+
+```command``` Execute a simple command or display information about commands.
+
+Its just used to execute the command and also by using the ```-v``` flag we could see the some information about that program.
+
+![image](https://user-images.githubusercontent.com/69865283/181805249-40e0e568-d41e-4094-b4e7-513eea5154a0.png)
+
 
 ## man bash
 
