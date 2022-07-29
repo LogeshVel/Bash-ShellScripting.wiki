@@ -40,6 +40,14 @@ Example
 ![image](https://user-images.githubusercontent.com/69865283/180640563-bc2277d2-7eeb-4fcb-a5df-f84948e79444.png)
 
 
+### expr
+
+```expr``` - evaluate expressions
+
+![image](https://user-images.githubusercontent.com/69865283/181800013-2d638bf9-f816-449b-9f35-4d7574bf5dff.png)
+
+
+
 ### uptime
 
 To check the uptime of the system
