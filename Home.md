@@ -7,6 +7,12 @@ example:
 
 ```type ps```
 
+## SHELL
+
+To check which shell type currently using, we could use the ```SHELL``` variable
+
+![image](https://user-images.githubusercontent.com/69865283/181788794-60723ef9-fcf4-47f4-927d-a8ed887e1ff3.png)
+
 
 ## man bash
 
