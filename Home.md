@@ -22,6 +22,12 @@ Its just used to execute the command and also by using the ```-v``` flag we coul
 ![image](https://user-images.githubusercontent.com/69865283/181805249-40e0e568-d41e-4094-b4e7-513eea5154a0.png)
 
 
+## os-release
+
+![image](https://user-images.githubusercontent.com/69865283/181917527-f1aaaa18-146b-4dcd-907a-aa4b74e0dd20.png)
+
+
+
 ## man bash
 
 To see all available **shell variables** and much more.
