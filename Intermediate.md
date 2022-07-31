@@ -310,8 +310,16 @@ do
 done
 ```
 
-
 ![image](https://user-images.githubusercontent.com/69865283/180917724-fa7b54ef-0499-466a-a9e5-845e24652d31.png)
+
+
+Looping over the files in the given path
+
+![image](https://user-images.githubusercontent.com/69865283/182033801-0060fea3-9da9-496b-824a-911eedd141bd.png)
+
+In the given folder
+
+![image](https://user-images.githubusercontent.com/69865283/182033888-0e3e60de-3c40-46dc-9aa9-e76334862dff.png)
 
 
 ## while
