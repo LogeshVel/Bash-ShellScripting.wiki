@@ -65,5 +65,15 @@ __See the available formats in the man page__
 ![image](https://user-images.githubusercontent.com/69865283/180692271-897a9af9-8ad4-42d0-aaab-a59dc31d7ded.png)
 
 
+## /usr/local/bin
+
+What's the suitable location to place the script that is shared with some users.
+
+```/usr/local/bin```
+
+[Linux Foundation FHS](https://refspecs.linuxfoundation.org/FHS_3.0/fhs/ch04s09.html)
+
+![image](https://user-images.githubusercontent.com/69865283/182063332-5a046e44-e50e-4086-aff6-f797a5b57413.png)
+
 
 
