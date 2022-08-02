@@ -104,6 +104,8 @@ cron [-f] [-L loglevel]
 
 
 
+Use the crontab to edit the cron file where we will schedule the job.
+
 ```crontab``` - maintain crontab files for individual users
 
 **m h  dom mon dow   command** - _minute hour day-of-month month day-of-week_
