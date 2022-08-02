@@ -51,6 +51,25 @@ Mark each NAME as read-only; the values of these NAMEs may not be changed by sub
 ![image](https://user-images.githubusercontent.com/69865283/181586870-9c4f6e3a-83ba-4580-a1fe-f718c1e73d51.png)
 
 
+## Scheduling Jobs
+
+We will be using the ```at``` package for this. We have to install this before using it.
+
+```at```      executes commands at a specified time.
+
+```atq```     lists the user's pending jobs, unless the user is the superuser; in that case, everybody's jobs are listed.  The format of the output
+               lines (one for each job) is: Job number, date, hour, queue, and username.
+
+```atrm <job_id>```    deletes jobs, identified by their job number.
+
+Example:
+
+```at TIME -f <file>```
+
+
+![image](https://user-images.githubusercontent.com/69865283/182402428-bcac2b80-d323-43dc-b1eb-0487b28ae493.png)
+
+
 ## Pipelines
 
 See this topic in the ```man bash``` cmd
