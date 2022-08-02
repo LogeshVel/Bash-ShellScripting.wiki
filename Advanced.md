@@ -81,9 +81,33 @@ For  example, to run a job at 4pm three days from now, you would do at 4pm + 3 d
 
 If you specify a job to absolutely run at a specific time and date in the past, the job will run as soon as possible.  For example, if it  is 8pm and you do a at 6pm today, it will run more likely at 8:05pm.
 
-### crontab
+### cron
+
+```cron``` - daemon to execute scheduled commands
+
+
+```
+cron [-f] [-L loglevel]
+```
+
+* -f      Stay in foreground mode, don't daemonize.
+* -L loglevel
+               Tell cron what to log about jobs (errors are logged regardless of this value) as the sum of the following values:
+
+                   1      will log the start of all cron jobs
+
+                   2      will log the end of all cron jobs
+
+                   4      will log all failed jobs (exit status != 0)
+
+                   8      will log the process number of all cron jobs
+
+
 
 ```crontab``` - maintain crontab files for individual users
+
+**m h  dom mon dow   command** - _minute hour day-of-month month day-of-week_
+
 
 
 ## Pipelines
