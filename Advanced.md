@@ -51,6 +51,30 @@ Mark each NAME as read-only; the values of these NAMEs may not be changed by sub
 ![image](https://user-images.githubusercontent.com/69865283/181586870-9c4f6e3a-83ba-4580-a1fe-f718c1e73d51.png)
 
 
+## getopts
+
+```getopts```  Parse option arguments.
+
+
+```
+getopts optstring name [arg]
+```
+
+![image](https://user-images.githubusercontent.com/69865283/182648560-5ad62634-9351-4276-8052-610196672609.png)
+
+
+_Getopts_ is used by shell procedures to parse positional parameters as options.
+
+_OPTSTRING_ contains the option letters to be recognized; **if a letter is followed by a colon, the option is expected to have an argument, which should be separated from it by white space**.
+
+The argument of the optional flag is set to the SHELL varibale **OPTARG**
+
+Sample script:
+
+![image](https://user-images.githubusercontent.com/69865283/182649117-dac3409d-f48d-4c98-89cb-d37a8d4040a0.png)
+
+
+
 ## Scheduling Jobs
 
 ### at
