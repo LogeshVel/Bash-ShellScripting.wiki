@@ -172,5 +172,20 @@ It is optional to use the $ sign for the variable used inside the Arithmetic exp
 
 ![image](https://user-images.githubusercontent.com/69865283/182747628-59c7972d-60de-4541-93d9-ecca823697e4.png)
 
+### let
+
+```let arg [arg ...]```
+    
+Evaluate arithmetic expressions.
+    
+Evaluate each ARG as an arithmetic expression.
+
+![image](https://user-images.githubusercontent.com/69865283/182748156-3c132816-95c7-4b05-9e14-28fe4c642370.png)
+
+Example:
+
+![image](https://user-images.githubusercontent.com/69865283/182748210-80587907-7501-4c92-9d32-fafa7e9dfc52.png)
+
+
 
 
