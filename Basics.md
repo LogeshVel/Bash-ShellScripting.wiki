@@ -163,3 +163,9 @@ Exit status of the previous command execution is stored in the special variable 
 
 ![image](https://user-images.githubusercontent.com/69865283/182746840-a2398649-b844-493c-bf5e-50abb34539c3.png)
 
+It is optional to use the $ sign for the variable used inside the Arithmetic expression
+
+
+![image](https://user-images.githubusercontent.com/69865283/182747380-1d48f037-7cec-4c6a-a42d-c7454145bb75.png)
+
+
