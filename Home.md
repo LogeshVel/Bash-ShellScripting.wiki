@@ -75,5 +75,37 @@ What's the suitable location to place the script that is shared with some users.
 
 ![image](https://user-images.githubusercontent.com/69865283/182063332-5a046e44-e50e-4086-aff6-f797a5b57413.png)
 
+## find
+
+```find``` - search for files in a directory hierarchy
+
+-type <c>
+              File is of type c:
+
+              b      block (buffered) special
+
+              c      character (unbuffered) special
+
+              d      directory
+
+              p      named pipe (FIFO)
+
+              f      regular file
+
+              l      symbolic  link; this is never true if the -L option or the -follow option is in effect, unless the symbolic link is broken.  If
+                     you want to search for symbolic links when -L is in effect, use -xtype.
+
+              s      socket
+
+              D      door (Solaris)
+
+              To search for more than one type at once, you can supply the combined list of type letters separated by a comma `,' (GNU extension).
+
+-name 
+
+name of the file or dir, supports the wildcard masks.
+
+
+![image](https://user-images.githubusercontent.com/69865283/182750944-ea78a303-04ea-4e71-a1fa-6e69dd1d4ce7.png)
 
 
