@@ -168,4 +168,9 @@ It is optional to use the $ sign for the variable used inside the Arithmetic exp
 
 ![image](https://user-images.githubusercontent.com/69865283/182747380-1d48f037-7cec-4c6a-a42d-c7454145bb75.png)
 
+#### increment/decrement
+
+![image](https://user-images.githubusercontent.com/69865283/182747628-59c7972d-60de-4541-93d9-ecca823697e4.png)
+
+
 
