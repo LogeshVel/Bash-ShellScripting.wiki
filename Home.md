@@ -77,7 +77,9 @@ What's the suitable location to place the script that is shared with some users.
 
 ## find
 
-```find``` - search for files in a directory hierarchy
+```find``` - search for files in a directory hierarchy **recursively**
+
+```find <from_path> -type <FILE_TYPE> -name <NAME_OF_FILE>```
 
 -type <c>
               File is of type c:
@@ -107,5 +109,4 @@ name of the file or dir, supports the wildcard masks.
 
 
 ![image](https://user-images.githubusercontent.com/69865283/182750944-ea78a303-04ea-4e71-a1fa-6e69dd1d4ce7.png)
-
 
