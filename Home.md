@@ -110,3 +110,54 @@ name of the file or dir, supports the wildcard masks.
 
 ![image](https://user-images.githubusercontent.com/69865283/182750944-ea78a303-04ea-4e71-a1fa-6e69dd1d4ce7.png)
 
+## tar
+
+```tar``` - an archiving utility
+
+Usage:
+
+To create tar file from the files or folders
+
+```tar -c [-f ARCHIVE] [OPTIONS] [FILE...]```
+
+**-c** is to create. **-f** is used to mentioned the tar file name, you can specify the additional options like **-v** for the verbose, finally files name and/or folders name
+
+Example:
+
+![image](https://user-images.githubusercontent.com/69865283/182985780-d590ef21-d859-4d7a-9d54-584c8fd18512.png)
+
+If you have the folder to archive then instead of files array give the folder name
+
+![image](https://user-images.githubusercontent.com/69865283/182985914-6e388d92-116b-416c-84a4-2b85c288f8f9.png)
+
+**-t** is used to list the contents of the tar file
+
+![image](https://user-images.githubusercontent.com/69865283/182986135-23a2c253-6b51-4ae0-95c0-84a817d02e85.png)
+
+
+**-x** is used to Extract files from an archive.
+
+![image](https://user-images.githubusercontent.com/69865283/182986336-b36e3bd1-656b-4f3c-9715-20db2d079ed8.png)
+
+## gzip
+
+```gzip``` compress files
+
+Gzip reduces the size of the named files using Lempel-Ziv coding (LZ77).  Whenever possible, each file is replaced by one with the extension .gz
+
+```gzip filename```
+
+![image](https://user-images.githubusercontent.com/69865283/182986689-dc4016b9-0dcd-4ed2-a949-586fcd152d64.png)
+
+
+## gunzip
+
+```gunzip`` expand files
+
+![image](https://user-images.githubusercontent.com/69865283/182986942-94c648c0-5c84-4de7-9ad1-1393a218be3d.png)
+
+
+
+
+
+
