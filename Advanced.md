@@ -177,6 +177,19 @@ Examples:
 ![image](https://user-images.githubusercontent.com/69865283/183099555-1091b2db-eb0d-4e9c-8a0c-1183631ea654.png)
 
 
+```-f``` option is used to cut the LIST (array separated by tab default)
+
+```-f 1``` first element of the array
+
+![image](https://user-images.githubusercontent.com/69865283/183101222-61b89f61-8703-4bc5-abe9-4d80d649b4bd.png)
+
+
+```-d '<DELIM>'``` use DELIM instead of TAB for field delimiter (should be used along with the -f option to cut the fields with the DELIM we need)
+
+![image](https://user-images.githubusercontent.com/69865283/183101910-39a89be8-57ca-4d1f-b75f-9b36672f8853.png)
+
+
+
 
 ## Pipelines
 
