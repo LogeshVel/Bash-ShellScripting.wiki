@@ -146,6 +146,36 @@ Use the crontab to edit the cron file where we will schedule the job.
 ```
 
 
+## Data Processing
+
+### cut
+
+```cut``` - remove sections from each line of files
+
+Print selected parts of lines from each FILE to standard output.
+
+**-b** select only these bytes
+
+**-c** select only these characters
+
+**-d** use DELIM instead of TAB for field delimiter
+
+Using ```-c``` give the position of the character. 
+
+Examples:
+
+```-c <POSITION>```
+
+```-c <START_POSITION>-<END_POSITION>```
+
+```-c <START_POSITION>-``` start from the given poistion to the line end
+
+```-c -<END_POSITION>``` start from the beginning of the line and end at the given END_POSITION
+
+![image](https://user-images.githubusercontent.com/69865283/183098706-6484f34b-0cb2-4c3b-a17c-0a4c402f22a8.png)
+
+
+
 ## Pipelines
 
 See this topic in the ```man bash``` cmd
