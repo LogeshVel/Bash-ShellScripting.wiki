@@ -139,6 +139,27 @@ If you have the folder to archive then instead of files array give the folder na
 
 ![image](https://user-images.githubusercontent.com/69865283/182986336-b36e3bd1-656b-4f3c-9715-20db2d079ed8.png)
 
+
+**-z** is used to to compress the file. (like _gzip_)
+
+![image](https://user-images.githubusercontent.com/69865283/182987671-cbeb5375-3e1f-46c7-a25d-70a529549ca4.png)
+
+**To extract the compressed tar using the tar command**
+
+Note: When you are working with the tar compressed file always use the **-z** options.
+
+![image](https://user-images.githubusercontent.com/69865283/182988222-a4458326-9d0e-493f-96c1-1bc043336840.png)
+
+```tar``` command,
+- ```-f``` to specify the archive file name
+- ```-c``` to create
+- ```-t``` to list the contents of the archive file
+- ```-x``` to extract the archive file
+- ```-z``` while working with the compressed archive
+- ```-v``` is for verbosity
+
+
+
 ## gzip
 
 ```gzip``` compress files
