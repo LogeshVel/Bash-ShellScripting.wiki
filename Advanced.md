@@ -189,6 +189,20 @@ Examples:
 ![image](https://user-images.githubusercontent.com/69865283/183101910-39a89be8-57ca-4d1f-b75f-9b36672f8853.png)
 
 
+### awk
+
+```awk``` - pattern scanning and text processing language
+
+```-F value```       sets the field separator, FS, to value. By default the FS is spaces (any whitespace)
+
+Issue in teh cut that ```awk``` solves
+
+irregular field separation
+
+![image](https://user-images.githubusercontent.com/69865283/183107412-23168e41-bf9f-43d1-bdce-291d7ec37ef3.png)
+
+
+
 
 
 ## Pipelines
