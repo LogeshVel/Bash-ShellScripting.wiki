@@ -150,6 +150,23 @@ Exit status of the previous command execution is stored in the special variable 
 ![image](https://user-images.githubusercontent.com/69865283/180649956-101eb12c-b0bb-45e8-ab3a-b0488383bc8d.png)
 
 
+### !$ - previous argument
+
+![image](https://user-images.githubusercontent.com/69865283/182989353-f5408bf3-f32c-4e4b-815e-efe313967daf.png)
+
+
+### !<partial_cmd> - previous match command
+
+T<partial_cmd> - should be only the command name not the args or options.
+
+
+![image](https://user-images.githubusercontent.com/69865283/182989509-6c5efb38-ca9f-4655-8de8-198f0b9c8e44.png)
+
+only the command name no extra args. ```!<partial_cmd>``` matches the last recently executed command.
+
+![image](https://user-images.githubusercontent.com/69865283/182990044-e4110aca-6308-4451-91a2-57508eddeef9.png)
+
+
 ### [[ - conditional expression.
 
 ```[[``` is a shell keyword
