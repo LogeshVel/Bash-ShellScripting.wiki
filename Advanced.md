@@ -195,11 +195,32 @@ Examples:
 
 ```-F value```       sets the field separator, FS, to value. By default the FS is spaces (any whitespace)
 
-Issue in teh cut that ```awk``` solves
+example:
 
-irregular field separation
+```awk '{print $1,$2}' filename``` - prints the First and second field of the line by using the default FS(any whitespaces)
+
+![image](https://user-images.githubusercontent.com/69865283/183111737-0b7d4b93-9418-4e66-b936-c66bfef899d3.png)
+
+Using custom FS
+
+```awk -F '<FS>' '{print $1,$2}' filename```
+
+![image](https://user-images.githubusercontent.com/69865283/183111930-665578d5-b6f0-46e7-9443-ef9d26ccc9cc.png)
+
+Output Field Separators (like Python print without +)
+
+![image](https://user-images.githubusercontent.com/69865283/183113357-d0d31a65-4e98-4e2a-9487-f439ebcfc213.png)
+
+
+Issue in the cut that ```awk``` solves
+
+- irregular field separation
 
 ![image](https://user-images.githubusercontent.com/69865283/183107412-23168e41-bf9f-43d1-bdce-291d7ec37ef3.png)
+
+- Character as the FS
+
+![image](https://user-images.githubusercontent.com/69865283/183112750-52dcda56-16d0-4981-8908-353b0f1c75ad.png)
 
 
 
