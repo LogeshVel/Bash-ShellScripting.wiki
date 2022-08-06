@@ -235,6 +235,10 @@ Issue in the cut that ```awk``` solves
 
 ![image](https://user-images.githubusercontent.com/69865283/183243189-fbb38896-bc36-4148-b33d-114513490f52.png)
 
+```-n``` to sort the numbers
+
+![image](https://user-images.githubusercontent.com/69865283/183243379-5d203776-4473-40a8-81b7-de50d205c9b1.png)
+
 
 
 ## Pipelines
