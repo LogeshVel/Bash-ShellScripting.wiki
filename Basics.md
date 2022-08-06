@@ -173,6 +173,14 @@ only the command name no extra args. ```!<partial_cmd>``` matches the last recen
 
 ![image](https://user-images.githubusercontent.com/69865283/180818349-ddb1cfde-eb09-43df-a752-9197001d3620.png)
 
+To know more about the Conditional Expression see the man page of the bash and search for 'CONDITIONAL EXPRESSIONS'
+
+```man bash```
+
+There you can find all the CONDITIONAL EXPRESSIONS to use in [[ ]].
+
+[Example code in this repo](https://github.com/LogeshVel/Bash-ShellScripting/tree/main/bash_scripts/if_statement/is_exists)
+
 
 ### $((  ))
 
