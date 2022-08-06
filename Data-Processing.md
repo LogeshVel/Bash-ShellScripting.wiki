@@ -134,3 +134,19 @@ Head by default limits the output to 10 lines.
 ![image](https://user-images.githubusercontent.com/69865283/183244231-c06dd7d5-13b3-4512-8be4-7f3a1898c47f.png)
 
 
+# grep
+
+```grep```  searches  for  PATTERNS in each FILE.
+
+![image](https://user-images.githubusercontent.com/69865283/181917830-88fb4db1-0002-4928-b483-3ade23070ad4.png)
+
+**-i** Ignore case
+
+**-v** Invert the sense of matching, to select non-matching lines.
+
+
+![image](https://user-images.githubusercontent.com/69865283/183104441-47ce37a5-9820-40d7-b674-0932df40826b.png)
+
+**-c** print a count of matching lines 
+
+![image](https://user-images.githubusercontent.com/69865283/183244429-536a659b-7c7c-460f-8c34-405d0d1cd9fa.png)
