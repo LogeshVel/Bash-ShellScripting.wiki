@@ -182,16 +182,21 @@ There you can find all the CONDITIONAL EXPRESSIONS to use in [[ ]].
 [Example code in this repo](https://github.com/LogeshVel/Bash-ShellScripting/tree/main/bash_scripts/if_statement/is_exists)
 
 
-### $((  ))
+### $(( ARITHMETIC EVALUATION ))
 
-```$(( ARITHMETIC EXPRESSION ))```
+```$(( ARITHMETIC EVALUATION ))```
+
 
 ![image](https://user-images.githubusercontent.com/69865283/182746840-a2398649-b844-493c-bf5e-50abb34539c3.png)
 
-It is optional to use the $ sign for the variable used inside the Arithmetic expression
+It is optional to use the $ sign for the variable used inside the Arithmetic EVALUATION
 
 
 ![image](https://user-images.githubusercontent.com/69865283/182747380-1d48f037-7cec-4c6a-a42d-c7454145bb75.png)
+
+To know more about the ARITHMETIC EVALUATION see the man page of the bash and search for 'ARITHMETIC EVALUATION'
+
+
 
 #### increment/decrement
 
