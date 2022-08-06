@@ -223,6 +223,17 @@ Issue in the cut that ```awk``` solves
 ![image](https://user-images.githubusercontent.com/69865283/183112750-52dcda56-16d0-4981-8908-353b0f1c75ad.png)
 
 
+## sort
+
+```sort``` - sort lines of text files
+
+```-b``` ignore leading blanks
+
+```-f``` ignore cases
+
+```-r``` reverse the result of comparisons
+
+![image](https://user-images.githubusercontent.com/69865283/183243189-fbb38896-bc36-4148-b33d-114513490f52.png)
 
 
 
