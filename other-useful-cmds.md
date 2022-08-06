@@ -20,3 +20,16 @@ To install
 
 ![image](https://user-images.githubusercontent.com/69865283/183251374-e81f9971-f709-40db-8bb4-a69a8b243854.png)
 
+
+# ssh-copy-id
+
+```ssh-copy-id``` — use locally available keys to authorise logins on a remote machine
+
+To copy our SSH public key to the remote machine. So that in future when we want to login to that remote machine it won't asks for the password. It will authenticates us with the key we have provided.
+
+[SSH Academy](https://www.ssh.com/academy/ssh/copy-id)
+
+
+![image](https://user-images.githubusercontent.com/69865283/183252136-7d3974aa-525e-4159-a5ac-fe9cfe28c031.png)
+
+
