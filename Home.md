@@ -195,3 +195,9 @@ Gzip reduces the size of the named files using Lempel-Ziv coding (LZ77).  Whenev
 ![image](https://user-images.githubusercontent.com/69865283/183100172-09b0af5d-1671-491c-8aa3-e83dd79a2061.png)
 
 
+## du
+
+```du``` - estimate file space usage
+
+![image](https://user-images.githubusercontent.com/69865283/183243451-9181008e-166f-464e-bb47-351e1a9d452d.png)
+
