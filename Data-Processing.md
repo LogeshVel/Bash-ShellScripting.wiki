@@ -96,7 +96,7 @@ Issue in the cut that ```awk``` solves
 
 Sort based on the field.
 
-```-t "<FIELD_SEPARATOR>" to separate the fields based on the given FS
+```-t "<FIELD_SEPARATOR>"``` to separate the fields based on the given FS
 
 ```-k <field_poisition>``` Position of the field to sort
 
