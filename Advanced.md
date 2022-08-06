@@ -235,10 +235,13 @@ Issue in the cut that ```awk``` solves
 
 ![image](https://user-images.githubusercontent.com/69865283/183243189-fbb38896-bc36-4148-b33d-114513490f52.png)
 
-```-n``` to sort the numbers
+```-n``` to sort the numbers (numeric values)
 
 ![image](https://user-images.githubusercontent.com/69865283/183243379-5d203776-4473-40a8-81b7-de50d205c9b1.png)
 
+```-h``` to sort the Human readable values.
+
+![image](https://user-images.githubusercontent.com/69865283/183243586-9d9cbf60-ae99-4b27-9248-7bf98e2ee3f6.png)
 
 
 ## Pipelines
