@@ -26,20 +26,6 @@ Its just used to execute the command and also by using the ```-v``` flag we coul
 
 ![image](https://user-images.githubusercontent.com/69865283/181917527-f1aaaa18-146b-4dcd-907a-aa4b74e0dd20.png)
 
-## grep
-
-```grep```  searches  for  PATTERNS in each FILE.
-
-![image](https://user-images.githubusercontent.com/69865283/181917830-88fb4db1-0002-4928-b483-3ade23070ad4.png)
-
-**-i** Ignore case
-
-**-v** Invert the sense of matching, to select non-matching lines.
-
-
-![image](https://user-images.githubusercontent.com/69865283/183104441-47ce37a5-9820-40d7-b674-0932df40826b.png)
-
-
 
 ## man bash
 
