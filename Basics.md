@@ -167,7 +167,7 @@ only the command name no extra args. ```!<partial_cmd>``` matches the last recen
 ![image](https://user-images.githubusercontent.com/69865283/182990044-e4110aca-6308-4451-91a2-57508eddeef9.png)
 
 
-### [[ CONDITIONAL EXPRESSIONS ]]
+### ```[[ CONDITIONAL EXPRESSIONS ]]```
 
 ```[[``` is a shell keyword
 
