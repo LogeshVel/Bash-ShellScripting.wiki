@@ -94,6 +94,16 @@ Issue in the cut that ```awk``` solves
 
 ![image](https://user-images.githubusercontent.com/69865283/183243586-9d9cbf60-ae99-4b27-9248-7bf98e2ee3f6.png)
 
+Sort based on the field.
+
+```-t "<FIELD_SEPARATOR>" to separate the fields based on the given FS
+
+```-k <field_poisition>``` Position of the field to sort
+
+![image](https://user-images.githubusercontent.com/69865283/183244715-7915f7c0-cf66-42b9-b68f-8def79969ddc.png)
+
+
+
 # uniq
 
 ```uniq``` - report or omit repeated lines
