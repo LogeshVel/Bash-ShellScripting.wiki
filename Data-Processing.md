@@ -112,3 +112,25 @@ Same exampel without ```sort```
 # wc
 
 ```wc``` - print newline, word, and byte counts for each file
+
+**wc displays _number of lines_ , _number of words_ , _number of bytes_**
+
+
+Below example:
+
+Head by default limits the output to 10 lines.
+
+![image](https://user-images.githubusercontent.com/69865283/183244146-23dc32ba-c35d-46c0-a892-88317f73efe0.png)
+
+
+**-l** to display the lines
+
+**-c** print the byte counts
+
+**-m** print the character counts
+
+**-w** print the word counts
+
+![image](https://user-images.githubusercontent.com/69865283/183244231-c06dd7d5-13b3-4512-8be4-7f3a1898c47f.png)
+
+
