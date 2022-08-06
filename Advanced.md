@@ -243,6 +243,22 @@ Issue in the cut that ```awk``` solves
 
 ![image](https://user-images.githubusercontent.com/69865283/183243586-9d9cbf60-ae99-4b27-9248-7bf98e2ee3f6.png)
 
+## uniq
+
+```uniq``` - report or omit repeated lines
+
+**-c** count the occurance
+
+![image](https://user-images.githubusercontent.com/69865283/183243777-1761627a-a8f6-413b-8581-cd637b443d97.png)
+
+**uniq works only with the input that is sorted. Since the uniq compares the current line with the next line so the input should be sorted**
+
+Same exampel without ```sort```
+
+![image](https://user-images.githubusercontent.com/69865283/183243813-35dc9fef-225d-4e72-aaea-0180348ec0ae.png)
+
+
+
 
 ## Pipelines
 
