@@ -35,3 +35,25 @@ To copy our SSH public key to the remote machine. So that in future when we want
 
 ![image](https://user-images.githubusercontent.com/69865283/183252280-de3d37dd-5460-4b93-9036-c3c8e610cc48.png)
 
+
+# true
+
+```true``` - do nothing, successfully
+
+Exit with a status code indicating success.
+
+![image](https://user-images.githubusercontent.com/69865283/183253097-2e629c62-a585-4c17-95ee-8ab414e07751.png)
+
+
+# false
+
+```false``` - do nothing, unsuccessfully
+
+Exit with a status code indicating failure.
+
+
+![image](https://user-images.githubusercontent.com/69865283/183253136-4683266a-78c3-42cc-8624-ccea329812aa.png)
+
+
+
+
