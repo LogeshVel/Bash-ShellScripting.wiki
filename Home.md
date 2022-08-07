@@ -6,6 +6,8 @@ A file that contains a series of commands.
 
 Anything you can do on the command line can be automated by writing a shell script.
 
+**In Linux everything is a File**. Everything is a file. 📁 
+
 ## type
 
 We can use ```type``` command to check whether the command or is what type shell builtin or ...
