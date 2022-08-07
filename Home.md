@@ -1,5 +1,11 @@
 # Shell Scripting
 
+What is shell script?
+
+A file that contains a series of commands. 
+
+## type
+
 We can use ```type``` command to check whether the command or is what type shell builtin or ...
 
 example:
