@@ -4,6 +4,8 @@ What is shell script?
 
 A file that contains a series of commands. 
 
+Anything you can do on the command line can be automated by writing a shell script.
+
 ## type
 
 We can use ```type``` command to check whether the command or is what type shell builtin or ...
