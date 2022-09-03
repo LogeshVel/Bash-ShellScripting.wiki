@@ -213,6 +213,13 @@ The ```ln``` command syntax for creating symbolic links is as follows:
 ln -s [OPTIONS] FILE LINK
 ```
 
+Source file (My script)
+
+![image](https://user-images.githubusercontent.com/69865283/188262036-dac8d09d-eaa5-4728-9a2d-c4e01dbeb2d6.png)
+
+Linking the file to form a Global cmd.
+
+![image](https://user-images.githubusercontent.com/69865283/188262075-145e29be-1bea-463e-8001-41120add3402.png)
 
 
 
