@@ -201,3 +201,18 @@ Gzip reduces the size of the named files using Lempel-Ziv coding (LZ77).  Whenev
 
 ![image](https://user-images.githubusercontent.com/69865283/183243546-3a573943-13df-4a26-8431-c58eb49ffb1e.png)
 
+## ln
+
+```ln``` creating links between files
+
+By default, the ln command creates hard links. To create a symbolic link, use the ```-s``` (--symbolic) option.
+
+The ```ln``` command syntax for creating symbolic links is as follows:
+
+```
+ln -s [OPTIONS] FILE LINK
+```
+
+
+
+
