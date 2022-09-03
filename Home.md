@@ -221,5 +221,8 @@ Linking the file to form a Global cmd.
 
 ![image](https://user-images.githubusercontent.com/69865283/188262075-145e29be-1bea-463e-8001-41120add3402.png)
 
+Output of the ```ls``` shows the link that we created.
+
+![image](https://user-images.githubusercontent.com/69865283/188262219-afbce1af-e851-4d54-9cb7-936455d1a746.png)
 
 
