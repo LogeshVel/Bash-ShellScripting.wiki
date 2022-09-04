@@ -6,6 +6,12 @@ To hash the file or strings
 
 ```echo <YOUR_STRING> | sha256sum``` - to hash the string you like
 
+***Note** The ```echo``` command adds up an trailing newline. 
+
+![image](https://user-images.githubusercontent.com/69865283/188294983-60ac8938-f7a5-42c0-9cd8-5dc4b05164cd.png)
+
+Here same string but the 1st has the trailing new line. In the second one ```-n``` do not output the trailing newline.
+
 _Available hashing algorithmns_
 
 ![image](https://user-images.githubusercontent.com/69865283/180693729-142d36da-5e14-493b-8a5c-b2d0e7b60d9d.png)
