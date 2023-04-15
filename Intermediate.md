@@ -437,6 +437,8 @@ Here in the below image I have given the password of the user _logesh_
 
 Redirects stdout to the file and stdin from the file
 
+[File redirection - ref](https://www.redhat.com/sysadmin/linux-shell-redirection-pipelining)
+
 ### output
 
 we can redirect the standard output to some files using the ```>``` or ```>>```
